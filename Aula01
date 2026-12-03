@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa feminina 2027</title>
+</head>
+<body>
+    </header>
+<p>Copa Feminina 2027</p>
+<nav aria-label="principal">
+    <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="selecoes.html">Seleçôes</a></li>
+        <li><a href="sedes.html">Sedes</a></li>
+        <li><a href="jogos.html">Jogos</a></li>
+        </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <p>Brasil . primeira edição na América do Sul</p>
+            <h1>Copa do Mundo Feminina 2027</h1>
+            <p>De 24 de junho a 25 de julho de 2027.</p>
+            <a href="jogos.html">Ver jogos do Brasil</a>
+            <a href="sedes.html">Conhecer as sedes</a>
+            <img src="img/destaque.jpg"
+            alt="Jogadoras comemorando um gol">
+        </section>
+        <section>
+            <h2>Faltam para a abertura</h2>
+            <p><span id="dias">000</span> dias e
+                <span id="horas">00</span> horas</p>
+                </section>
+                <section>
+                    <h2>Ingressos</h2>
+                    <p>Venda só no site oficial da FIFA.</p>
+                    <a href="https://www.fifa.com/tickets"
+                    target="_blank">Comprar (abre em nova aba)</a>
+                    </section>
+                    <section>
+    </main>
+<footer>
+    <p>Dados oficiais:
+    <a href="https://www.gov.br/esporte">
+        Ministèrio do Esporte</a>
+    </p>
+    <p><small>Fotos:Wikipedia commons,
+        lincença CC BY-SA 4.8</small></p>
+    <p><small> 2026 Copa Feminina 2027.
+        Site nâo oficial, sem vìnculo com a FIFA.
+    </small><p></p>
+</footer>
+
+
+
+</body>
+</html>
