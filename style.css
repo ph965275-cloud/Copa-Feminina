@@ -312,3 +312,30 @@ button.botao { font: inherit; font-weight: 600; cursor: pointer; }
     .placar { grid-template-columns: 1fr; }
     .palpite { padding: 16px; }
 }
+/* ===== Tema azul e verde ===== */
+:root {
+    --texto: #0b2a4a;
+    --texto-suave: #3d5a73;
+    --borda: #b9d0e0;
+    --fundo-cinza: #e8f2f8;
+    --azul: #0b4f9c;
+    --verde: #1f9d55;
+}
+.cabecalho { background: var(--azul); color: #fff; border-bottom: 4px solid var(--verde); }
+.cabecalho a { color: #fff; }
+.menu a[aria-current="page"] { border-bottom-color: var(--verde); }
+.botao { background: var(--verde); border-color: var(--verde); color: #fff; }
+.botao:hover { background: #17803f; border-color: #17803f; }
+.botao-secundario { background: #fff; color: var(--azul); border-color: var(--azul); }
+.botao-secundario:hover { background: var(--fundo-cinza); }
+.sobretitulo { color: var(--verde); }
+.destaque h1 { color: var(--azul); }
+.contagem { background: var(--azul); }
+.contagem h2 { color: #fff; }
+.relogio div { border-color: var(--verde); }
+.relogio span { color: var(--azul); }
+.ingressos { border-color: var(--verde); }
+.card { border-top: 4px solid var(--verde); }
+.card a { color: var(--azul); }
+.rodape { background: var(--azul); color: #fff; border-top: 4px solid var(--verde); }
+.rodape a { color: #fff; }

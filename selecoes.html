@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleções classificadas | Copa Feminina 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho">
+    <a class="logo" href="index.html">Copa Feminina 2027</a>
+    <nav aria-label="Menu principal">
+        <ul class="menu">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="selecoes.html" aria-current="page">Seleções</a></li>
+            <li><a href="sedes.html">Sedes</a></li>
+            <li><a href="jogos.html">Jogos</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="conteudo" class="pagina">
+    <h1>Seleções classificadas</h1>
+    <p class="subtitulo">32 vagas no total. A lista cresce conforme as eliminatórias e a repescagem terminam.</p>
+
+    <section class="filtros" aria-label="Filtros de seleções">
+        <div class="filtro-botoes" role="group" aria-label="Filtrar por confederação">
+            <button type="button" class="filtro ativo" aria-pressed="true">Todas</button>
+            <button type="button" class="filtro" aria-pressed="false">AFC</button>
+            <button type="button" class="filtro" aria-pressed="false">CAF</button>
+            <button type="button" class="filtro" aria-pressed="false">Concacaf</button>
+            <button type="button" class="filtro" aria-pressed="false">Conmebol</button>
+            <button type="button" class="filtro" aria-pressed="false">OFC</button>
+            <button type="button" class="filtro" aria-pressed="false">UEFA</button>
+        </div>
+        <div class="filtro-busca">
+            <div>
+                <label for="busca">Buscar seleção</label>
+                <input type="search" id="busca" name="busca" placeholder="Digite um nome">
+            </div>
+            <p class="contador" aria-live="polite">Mostrando [N] seleções</p>
+        </div>
+    </section>
+
+    <ul class="grade grade-4">
+        <li class="card-selecao">
+            <div class="placeholder">Bandeira ou sigla</div>
+            <h2>[Nome da seleção]</h2>
+            <p>[Confederação]</p>
+        </li>
+        <li class="card-selecao">
+            <div class="placeholder">Bandeira ou sigla</div>
+            <h2>[Nome da seleção]</h2>
+            <p>[Confederação]</p>
+        </li>
+        <li class="card-selecao">
+            <div class="placeholder">Bandeira ou sigla</div>
+            <h2>[Nome da seleção]</h2>
+            <p>[Confederação]</p>
+        </li>
+        <li class="card-selecao">
+            <div class="placeholder">Bandeira ou sigla</div>
+            <h2>[Nome da seleção]</h2>
+            <p>[Confederação]</p>
+        </li>
+        <li class="card-selecao">
+            <div class="placeholder">Bandeira ou sigla</div>
+            <h2>[Nome da seleção]</h2>
+            <p>[Confederação]</p>
+        </li>
+        <li class="card-selecao">
+            <div class="placeholder">Bandeira ou sigla</div>
+            <h2>[Nome da seleção]</h2>
+            <p>[Confederação]</p>
+        </li>
+        <li class="card-selecao">
+            <div class="placeholder">Bandeira ou sigla</div>
+            <h2>[Nome da seleção]</h2>
+            <p>[Confederação]</p>
+        </li>
+        <li class="card-selecao">
+            <div class="placeholder">Bandeira ou sigla</div>
+            <h2>[Nome da seleção]</h2>
+            <p>[Confederação]</p>
+        </li>
+    </ul>
+    <p class="nota">Cards gerados a partir de dados/selecoes.json, com a fonte de cada informação.</p>
+</main>
+
+<footer class="rodape">
+    <p>Projeto escolar de Desenvolvimento Web · Fontes dos dados: <a href="https://www.fifa.com">FIFA</a> e <a href="https://www.cbf.com.br">CBF</a></p>
+</footer>
+</body>
+</html>
